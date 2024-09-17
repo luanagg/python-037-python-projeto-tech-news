@@ -43,9 +43,9 @@ Ao iniciar este projeto, você concorda com as diretrizes do Código de Conduta 
 
   1. Clone o repositório
 
-* Use o comando: `git clone git@github.com:tryber/python-0x-projeto-tech-news.git`
+* Use o comando: `git clone git@github.com:tryber/python-037-python-projeto-tech-news.git`
 * Entre na pasta do repositório que você acabou de clonar:
-  * `cd python-0x-projeto-tech-news`
+  * `cd python-037-python-projeto-tech-news`
 
   2. Crie o ambiente virtual para o projeto
 
@@ -84,7 +84,7 @@ Ao iniciar este projeto, você concorda com as diretrizes do Código de Conduta 
 
   7. Crie um novo `Pull Request` _(PR)_
 
-* Vá até a página de _Pull Requests_ do [repositório no GitHub](https://github.com/tryber/python-0x-projeto-tech-news/pulls)
+* Vá até a página de _Pull Requests_ do [repositório no GitHub](https://github.com/tryber/python-037-python-projeto-tech-news/pulls)
 * Clique no botão verde _"New pull request"_
 * Clique na caixa de seleção _"Compare"_ e escolha a sua branch **com atenção**
 * Coloque um título para a sua _Pull Request_
@@ -92,7 +92,7 @@ Ao iniciar este projeto, você concorda com as diretrizes do Código de Conduta 
 * Clique no botão verde _"Create pull request"_
 * Adicione uma descrição para o _Pull Request_ e clique no botão verde _"Create pull request"_
 * **Não se preocupe em preencher mais nada por enquanto!**
-* Volte até a [página de _Pull Requests_ do repositório](https://github.com/tryber/python-0x-projeto-tech-news/pulls) e confira que o seu _Pull Request_ está criado
+* Volte até a [página de _Pull Requests_ do repositório](https://github.com/tryber/python-037-python-projeto-tech-news/pulls) e confira que o seu _Pull Request_ está criado
 
 </details>
 
@@ -298,7 +298,7 @@ python3 -m pytest
 
   * No menu à direita, clique no _link_ **"Assignees"** e escolha **o seu usuário**;
 
-  * No menu à direita, clique no _link_ **"Reviewers"** e digite `students`, selecione o time `tryber/students-sd-0x`.
+  * No menu à direita, clique no _link_ **"Reviewers"** e digite `students`, selecione o time `tryber/students-sd-037-python`.
 
   Caso tenha alguma dúvida, [aqui tem um video explicativo](https://vimeo.com/362189205).
 
